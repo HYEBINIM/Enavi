@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+.wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+#map {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+/* 검색 바 */
+.search_bar {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.search_bar input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    padding: 6px 10px;
+    border-radius: 20px;
+}
+
+/* 카테고리 바 */
+.category_bar {
+    position: fixed;
+    top: 60px;
+    left: 10px;
+    right: 10px;
+    z-index: 1000;
+    background: white;
+    padding: 6px 10px;
+    border-radius: 20px;
+    display: flex;
+    overflow-x: auto;
+    white-space: nowrap;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    touch-action: pan-x;
+}
+
+.category_bar::-webkit-scrollbar {
+    display: none;
+}
+
+.category_bar button {
+    background: #e7eaf3;
+    border: none;
+    border-radius: 15px;
+    padding: 8px 14px;
+    font-size: 14px;
+    color: #333;
+    cursor: pointer;
+    margin-right: 8px;
+    white-space: nowrap;
+    user-select: none;
+}
+
+.category_bar button.active,
+.category_bar button:hover {
+    background: #007aff;
+    color: white;
+}
+
+.bottom-sheet {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 60px;
+    /* 탭 위에 고정 */
+    height: 200px;
+    background: white;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.1);
+    padding: 8px;
+    z-index: 999;
+    transition: transform 0.3s ease, height 0.3s ease;
+    transform: translateY(0);
+    overflow-y: auto;
+}
+
+.drag-handle {
+    width: 40px;
+    height: 4px;
+    background: #ccc;
+    border-radius: 2px;
+    margin: 12px auto;
+    cursor: pointer;
+}
+
+.bottom-content{
+    width: 100%;
+    height: calc(100% - 28px);
+}
+
+/* 하단 탭 */
+.tabs {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background: white;
+    border-top: 1px solid #ddd;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 998;
+}
+
+.tabs button {
+    background: none;
+    border: none;
+    font-size: 16px;
+    color: #666;
+    cursor: pointer;
+}
+
+.tabs button.active {
+    color: #007aff;
+    font-weight: bold;
+}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>ENAVI</title>
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <!-- 검색바 -->
+    <div class="search_bar">
+      <input id="searchInput" type="text" placeholder="장소 또는 주소를 검색하세요" id="searchInput" readonly/>
+    </div>
+
+    <!-- 카테고리 -->
+    <div class="category_bar">
+      <button class="active">음식점</button>
+      <button>카페</button>
+      <button>주차장</button>
+      <button>주유소</button>
+      <button>화장실</button>
+      <button>드라이브 스루</button>
+      <!-- 추가 버튼 -->
+    </div>
+
+    <!-- 지도 -->
+    <div id="map"></div>
+
+    <!-- Bottom Sheet -->
+<div class="bottom-sheet" id="bottomSheet">
+  <div class="drag-handle"></div>
+  <div class="bottom-content" id="bottomContent">
+    <!-- 콘텐츠 -->
+  </div>
+</div>
+
+
+    <!-- 고정 하단 탭 -->
+    <div class="tabs">
+      <button class="active">주변</button>
+      <button>저장</button>
+      <button>차량</button>
+      <button>마이</button>
+    </div>
+  </div>
+
+  <script src="js/map.js"></script>
+  <script src="js/category_bar_drag.js"></script>
+  <script src="js/bottom_sheet_click.js"></script>
+  <script src="js/place_page_move.js"></script>
+  <script type="text/javascript" src="https://oapi.map.naver.com/openapi/v3/maps.js?ncpKeyId=t14lkvxmuw"></script>
+</body>
+</html>
